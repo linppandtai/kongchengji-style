@@ -1,6 +1,6 @@
 # 空城计体 · 机翻逐词硬译体
 
-![效果对比：普通回答 vs 空城计体](assets/effect-compare.png)
+![空城计体 · 精神状态图](assets/kongcheng-1.png)
 
 > 或许这个 Skill 饥饿度清空之后，也只能和他进行两回合。它把大模型的输出整体转换为一台不懂上下文的翻译机逐词硬译的结果——语法外形完整、语气一本正经，语义却持续错位。
 
@@ -62,7 +62,7 @@
 
 ## 四种腔调
 
-![风格机制一览：五类语料、四种腔调、24 种错位机制](assets/style-mechanism.png)
+![语义坍塌 · 精神污染图](assets/kongcheng-2.png)
 
 1. **时政/解说庄重腔**（默认）——财经评论 + 纪录片旁白口吻，跨域术语乱入，反问收尾
 2. **文学破碎腔**——古文/课文被转译后的破碎史诗感，短句、有抒发
@@ -92,8 +92,8 @@
 ├── README.md                             # 本文件
 ├── LICENSE                               # MIT 许可证
 ├── assets/
-│   ├── effect-compare.png                # 效果对比图（普通 vs 空城计体）
-│   └── style-mechanism.png               # 风格机制图（五类语料 + 四腔调 + 24 机制）
+│   ├── kongcheng-1.png                   # 空城计体 · 精神状态图
+│   └── kongcheng-2.png                   # 语义坍塌 · 精神污染图
 └── references/
     └── word-by-word-lexicon.md           # 机制拆解、原视频逐句分析、四大流派金句库、机翻原理、反面清单
 ```
